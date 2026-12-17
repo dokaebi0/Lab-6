@@ -1,7 +1,5 @@
 \# Laboratory Work 6
 
-
-
 \## About the project
 
 
@@ -21,8 +19,6 @@ This is my laboratory work on Git.
 \- Creating commits
 
 \- Merging branches
-
-\- Resolving conflicts
 
 
 
