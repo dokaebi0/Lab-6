@@ -1,6 +1,6 @@
-\# Laboratory Work 6
+# Laboratory Work 6
 
-\## About the project
+## About the project
 
 
 
@@ -8,27 +8,23 @@ This is my laboratory work on Git.
 
 
 
-\## What I learned
+## What I learned
 
 
 
-\- Creating repositories
+- Creating repositories
 
-\- Working with branches
+- Working with branches
 
-\- Creating commits
+- Creating commits
 
-\- Merging branches
-
-
-
-\## Tools
+- Merging branches
 
 
 
-\- Git
+## Tools
 
-\- Git Bash
 
-\- GitHub
+
+- Git
 
