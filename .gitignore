@@ -1,0 +1,11 @@
+*.tmp
+*.temp
+*.log
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.a
+*.lig
+*.pdb
