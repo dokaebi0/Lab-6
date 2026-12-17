@@ -1,18 +1,38 @@
-\# Laboratory word 6
+\# Laboratory Work 6
 
 
 
-\## Description
-
-This repository contains the results of the laboratory work on Git version control.
-
-\## Topics
-
-* Creating and managing repositories
-* Working with commits.
-* Merging branches
-* Using Git Stash
-* Working with .gitignore file.
+\## About the project
 
 
+
+This is my laboratory work on Git.
+
+
+
+\## What I learned
+
+
+
+\- Creating repositories
+
+\- Working with branches
+
+\- Creating commits
+
+\- Merging branches
+
+\- Resolving conflicts
+
+
+
+\## Tools
+
+
+
+\- Git
+
+\- Git Bash
+
+\- GitHub
 
